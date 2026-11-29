@@ -1,0 +1,8 @@
+{
+  "name": "ri-risk-intelligence",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Protótipo de gestão de riscos corporativos",
+  "scripts": { "test": "node --test tests/domain.test.mjs", "check": "node --check dist/app.mjs && node --check dist/domain.mjs && node --check server.mjs", "dev": "node server.mjs" }
+}
